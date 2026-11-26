@@ -1,0 +1,13 @@
+{
+  "samples": [
+    {"key": "northstar", "title": "NorthStar Fleet Electrification RFP", "account_id": "ACC-NSL", "opportunity_id": "OPP-NSL-2027",
+     "project_type": "Fleet Depot Electrification", "site_count": 3, "fleet_size": 150, "complexity": "High",
+     "highlights": ["3 depots with different grid limits", "Missing grid capacity at one site", "Mixed AC/DC suitability"]},
+    {"key": "metrotransit", "title": "Eastgate Electric Bus Depot RFP", "account_id": "ACC-MTA", "opportunity_id": "OPP-MTA-DEPOT",
+     "project_type": "Municipal Bus Depot", "site_count": 1, "fleet_size": 60, "complexity": "Medium",
+     "highlights": ["Tight 7-hour overnight window", "Grid upgrade dependency", "Buy America mandate"]},
+    {"key": "urbancharge", "title": "UrbanCharge Public Network RFP", "account_id": "ACC-UCP", "opportunity_id": "OPP-UCP-NET",
+     "project_type": "Public Fast-Charging Network", "site_count": 5, "fleet_size": null, "complexity": "High",
+     "highlights": ["150 kW+ per port", "Contactless payment mandatory", "Dual CCS1 + NACS"]}
+  ]
+}

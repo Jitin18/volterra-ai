@@ -1,0 +1,106 @@
+#TITLE REQUEST FOR PROPOSAL
+#SUBTITLE Fleet Electrification Program 2027 — Depot Charging Infrastructure
+RFP Reference: NSL-RFP-2026-014
+Customer: NorthStar Logistics
+Project Name: NorthStar Fleet Electrification 2027
+Issue Date: November 2, 2026
+Proposal Due Date: December 4, 2026
+Anticipated Award Date: January 15, 2027
+Procurement Contact: Fleet Procurement Office, NorthStar Logistics
+
+#H1 1. Introduction
+NorthStar Logistics ("NorthStar") is a regional freight and last-mile logistics operator headquartered in Tacoma, Washington. As part of its 2030 decarbonization roadmap, NorthStar invites qualified EV charging solution providers to submit proposals for the design, supply, installation, commissioning and maintenance of depot charging infrastructure at three distribution facilities in Washington, Oregon and California.
+
+This document is a synthetic RFP created for a software demonstration. All organizations, sites and figures are fictional.
+
+#H1 2. Project Objectives
+- Electrify 150 delivery vehicles across three depots by mid-2027.
+- Ensure every vehicle departs each morning with sufficient charge for its daily route.
+- Remain within existing or planned site electrical capacity without disrupting depot operations.
+- Establish a single, networked charging platform with centralized monitoring and reporting.
+
+Total Fleet Size: 150 vehicles
+Number of Sites: 3
+
+#H1 3. General Technical Requirements
+The following requirements apply to all sites unless a site section states otherwise.
+Connector Standard: CCS1
+Communication Protocol: OCPP 2.0.1 (mandatory)
+Network Connectivity: LTE cellular (mandatory); site Ethernet cannot be guaranteed
+Supply Voltage: 480 V three-phase
+Required Certification: UL 2202 for DC equipment; UL 2594 for AC equipment
+Bidders shall describe how charging power will be managed so that site demand never exceeds the available grid capacity stated for each site.
+
+#PAGEBREAK
+#H1 4. Site Requirements
+#H2 4.1 Site 1: Seattle Distribution Center
+Location: Kent, WA
+Fleet Size: 50 battery-electric delivery vans
+Vehicle Type: Class 4 step van, 113 kWh battery
+Daily Energy per Vehicle: 80 kWh
+Vehicle Max AC Charge Rate: 19.2 kW
+Vehicle Max DC Charge Rate: 120 kW
+Arrival Window: 18:00 - 20:00
+Departure Window: 05:00 - 06:30
+Charging Window: 10 hours
+Available Grid Capacity: 800 kW
+Parking Bays: 50
+Minimum Simultaneous Charging: 16 vehicles
+Vehicle Rotation: Permitted — yard staff are available overnight to move vehicles between charging bays
+Preferred Charger Type: DC
+Ambient Temperature Range: -8°C to 38°C
+
+#H2 4.2 Site 2: Portland Logistics Hub
+Location: Portland, OR
+Fleet Size: 40 battery-electric delivery vans
+Vehicle Type: Class 3 cargo van, 89 kWh battery
+Daily Energy per Vehicle: 62 kWh
+Vehicle Max AC Charge Rate: 19.2 kW
+Vehicle Max DC Charge Rate: 100 kW
+Arrival Window: 19:00 - 21:00
+Departure Window: 05:30 - 07:00
+Charging Window: 9 hours
+Available Grid Capacity: approximately 500 kW, to be confirmed by the utility
+Parking Bays: 44
+Minimum Simultaneous Charging: 40 vehicles
+Vehicle Rotation: Not permitted — no overnight yard staff; every vehicle must be connected on arrival
+Connector Standard: CCS1 or J1772
+Preferred Charger Type: AC Level 2 acceptable
+Ambient Temperature Range: -10°C to 40°C
+
+#PAGEBREAK
+#H2 4.3 Site 3: Sacramento Fleet Depot
+Location: West Sacramento, CA
+Fleet Size: 60 medium-duty electric trucks
+Vehicle Type: Class 6 box truck, 210 kWh battery
+Daily Energy per Vehicle: 140 kWh
+Vehicle Max AC Charge Rate: 19.2 kW
+Vehicle Max DC Charge Rate: 150 kW
+Arrival Window: 16:00 - 18:00
+Departure Window: 04:00 - 05:00
+Charging Window: 10 hours
+Available Grid Capacity: Not available at time of issue — electrical service capacity will be confirmed following the utility site survey
+Parking Bays: 64
+Minimum Simultaneous Charging: 20 vehicles
+Vehicle Rotation: Permitted
+Charger Type Required: DC fast charging (mandatory)
+Ambient Temperature Range: -2°C to 46°C
+
+#H1 5. Commercial Requirements
+Indicative Budget: USD 4,800,000 (capital expenditure, all sites)
+Target Completion: Q2 2027
+Equipment Delivery Deadline: April 16, 2027
+Warranty: Minimum 5 years parts and labor on all charging hardware
+Uptime SLA: 97% per charger, measured monthly
+Pricing shall be itemized per site, with recurring software and maintenance services quoted separately. Proposals shall remain valid for at least 60 days.
+
+#PAGEBREAK
+#H1 6. Compliance and Submission
+- All DC charging equipment must be UL 2202 listed; AC equipment must be UL 2594 listed.
+- All chargers must be OCPP 2.0.1 compliant and connect to the bidder's charge management platform.
+- Bidders must state all assumptions, including any assumed electrical capacity where the RFP does not provide it.
+- Bidders must identify any requirement they cannot meet.
+- NorthStar will not accept proposals that rely on unverified grid capacity without a stated mitigation plan.
+
+#H1 7. Evaluation Criteria
+Technical solution and operational fit (35%), total cost of ownership (30%), delivery schedule (15%), service and uptime commitments (15%), sustainability reporting (5%).

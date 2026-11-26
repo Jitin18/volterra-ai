@@ -1,0 +1,34 @@
+{
+  "_disclaimer": "SYNTHETIC DEMONSTRATION PRICING RULES.",
+  "currency": "USD",
+  "quote_validity_days": 60,
+  "volume_discount_tiers": [
+    {"min_chargers": 50, "pct": "7.0"},
+    {"min_chargers": 25, "pct": "5.0"},
+    {"min_chargers": 10, "pct": "3.0"}
+  ],
+  "multi_site": {"min_sites": 3, "installation_discount_pct": "2.0"},
+  "infrastructure": {
+    "per_kw_of_service": "95.00",
+    "trenching_per_ft": "42.00",
+    "site_base_allowance": "12000.00",
+    "transformer_upgrade_allowance": "85000.00"
+  },
+  "software": {"cms_per_port_per_year_product": "VT-CMS", "lte_gateway_product": "VT-LTE"},
+  "project_management_pct": "3.5",
+  "contingency_pct": "5.0",
+  "premium_sla_uplift_pct": "35.0",
+  "extended_warranty_pct_of_unit_price_per_year": "4.5",
+  "discount_approval_threshold_pct": "10.0",
+  "max_discount_pct": "20.0",
+  "calculation_order": [
+    "1. List price lines: hardware (qty x unit price), installation (qty x install cost x site labor factor), electrical infrastructure allowance, accessories, year-1 software licences, year-1 maintenance, optional service packages.",
+    "2. Volume discount on charger hardware by total charger count across all sites.",
+    "3. Multi-site discount on installation when site count >= threshold.",
+    "4. Project management fee = pct x (net hardware + net installation + infrastructure).",
+    "5. Contingency = pct x (net installation + infrastructure).",
+    "6. Subtotal = sum of all net lines + project management + contingency.",
+    "7. Commercial discount (customer agreement + negotiated) = pct x (subtotal - contingency). Contingency is never discounted.",
+    "8. Total = subtotal - commercial discount. Each line rounded half-up to cents. Taxes excluded."
+  ]
+}

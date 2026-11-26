@@ -1,0 +1,44 @@
+{
+  "rfp_key": "northstar",
+  "project": {
+    "customer_name": "NorthStar Logistics",
+    "project_name": "NorthStar Fleet Electrification 2027",
+    "rfp_reference": "NSL-RFP-2026-014",
+    "issue_date": "2026-11-02",
+    "award_date": "2027-01-15",
+    "total_fleet_size": 150,
+    "site_count": 3,
+    "connector_types": ["CCS1"],
+    "ocpp_version": "2.0.1",
+    "network_connectivity": ["LTE"],
+    "supply_voltage_v": 480,
+    "certifications": ["UL 2202", "UL 2594"],
+    "budget_usd": 4800000,
+    "target_completion": "Q2 2027",
+    "delivery_deadline": "2027-04-16",
+    "warranty_years": 5,
+    "uptime_sla_pct": 97
+  },
+  "sites": {
+    "Seattle Distribution Center": {
+      "location": "Kent, WA", "fleet_size": 50, "battery_capacity_kwh": 113, "daily_energy_kwh": 80,
+      "vehicle_max_ac_kw": 19.2, "vehicle_max_dc_kw": 120, "arrival_window": "18:00-20:00", "departure_window": "05:00-06:30",
+      "charging_window_hours": 10, "grid_capacity_kw": 800, "parking_bays": 50, "min_simultaneous": 16, "vehicle_rotation": true,
+      "preferred_charger_type": "DC", "temp_min_c": -8, "temp_max_c": 38
+    },
+    "Portland Logistics Hub": {
+      "location": "Portland, OR", "fleet_size": 40, "battery_capacity_kwh": 89, "daily_energy_kwh": 62,
+      "vehicle_max_ac_kw": 19.2, "vehicle_max_dc_kw": 100, "arrival_window": "19:00-21:00", "departure_window": "05:30-07:00",
+      "charging_window_hours": 9, "grid_capacity_kw": 500, "parking_bays": 44, "min_simultaneous": 40, "vehicle_rotation": false,
+      "connector_types": ["CCS1", "J1772"], "preferred_charger_type": "AC", "temp_min_c": -10, "temp_max_c": 40
+    },
+    "Sacramento Fleet Depot": {
+      "location": "West Sacramento, CA", "fleet_size": 60, "battery_capacity_kwh": 210, "daily_energy_kwh": 140,
+      "vehicle_max_ac_kw": 19.2, "vehicle_max_dc_kw": 150, "arrival_window": "16:00-18:00", "departure_window": "04:00-05:00",
+      "charging_window_hours": 10, "parking_bays": 64, "min_simultaneous": 20, "vehicle_rotation": true,
+      "required_charger_type": "DC", "temp_min_c": -2, "temp_max_c": 46
+    }
+  },
+  "expected_missing": [{"site": "Sacramento Fleet Depot", "field": "grid_capacity_kw"}],
+  "expected_ambiguous": [{"site": "Portland Logistics Hub", "field": "grid_capacity_kw"}]
+}

@@ -1,0 +1,35 @@
+{
+  "_disclaimer": "SYNTHETIC DEMONSTRATION DATA. Fictional organizations; any resemblance to real companies is coincidental.",
+  "accounts": [
+    {"id": "ACC-NSL", "name": "NorthStar Logistics", "industry": "Transportation and Logistics", "region": "United States — Pacific Northwest & California",
+     "hq_city": "Tacoma, WA", "employees": 8200, "annual_revenue_usd": "2400000000", "customer_discount_pct": "3.0",
+     "description": "Regional freight and last-mile logistics operator running 1,900 delivery vehicles across 22 depots."},
+    {"id": "ACC-MTA", "name": "MetroTransit Authority", "industry": "Public Transit", "region": "United States — Mountain West",
+     "hq_city": "Denver, CO", "employees": 3100, "annual_revenue_usd": "640000000", "customer_discount_pct": "5.0",
+     "description": "Municipal transit agency operating 780 buses; committed to a zero-emission fleet by 2035."},
+    {"id": "ACC-GRD", "name": "GreenRoute Delivery", "industry": "E-commerce Last-Mile Delivery", "region": "United States — Texas",
+     "hq_city": "Austin, TX", "employees": 2600, "annual_revenue_usd": "410000000", "customer_discount_pct": "2.0",
+     "description": "Last-mile parcel delivery contractor electrifying van fleets in Austin, Dallas and Houston."},
+    {"id": "ACC-PFS", "name": "Pacific Fleet Services", "industry": "Fleet Leasing and Management", "region": "United States — Southern California",
+     "hq_city": "San Diego, CA", "employees": 1450, "annual_revenue_usd": "380000000", "customer_discount_pct": "2.5",
+     "description": "Full-service fleet leasing provider offering charging-as-a-service to commercial lessees."},
+    {"id": "ACC-UCP", "name": "UrbanCharge Properties", "industry": "Commercial Real Estate", "region": "United States — Chicago Metropolitan Area",
+     "hq_city": "Chicago, IL", "employees": 940, "annual_revenue_usd": "720000000", "customer_discount_pct": "2.0",
+     "description": "Owner-operator of retail and mixed-use properties adding public fast charging as an amenity revenue stream."},
+    {"id": "ACC-CSH", "name": "Cascade School District Transportation", "industry": "Education — Student Transportation", "region": "United States — Oregon",
+     "hq_city": "Salem, OR", "employees": 520, "annual_revenue_usd": "95000000", "customer_discount_pct": "4.0",
+     "description": "School district transportation department operating 140 school buses."}
+  ],
+  "opportunities": [
+    {"id": "OPP-NSL-2027", "account_id": "ACC-NSL", "name": "NorthStar Fleet Electrification 2027", "stage": "Proposal Development", "value_usd": null, "close_date": "2027-01-15", "owner": "Demo Sales Engineer", "sample_key": "northstar", "is_synthetic_history": false},
+    {"id": "OPP-MTA-DEPOT", "account_id": "ACC-MTA", "name": "Eastgate Electric Bus Depot", "stage": "Proposal Development", "value_usd": null, "close_date": "2027-02-01", "owner": "Demo Sales Engineer", "sample_key": "metrotransit", "is_synthetic_history": false},
+    {"id": "OPP-UCP-NET", "account_id": "ACC-UCP", "name": "UrbanCharge Public Fast-Charging Network", "stage": "Proposal Development", "value_usd": null, "close_date": "2027-03-01", "owner": "Demo Sales Engineer", "sample_key": "urbancharge", "is_synthetic_history": false},
+    {"id": "OPP-GRD-AUS", "account_id": "ACC-GRD", "name": "GreenRoute Austin Van Depot", "stage": "Negotiation", "value_usd": "1340000.00", "close_date": "2026-12-15", "owner": "Demo Sales Engineer", "is_synthetic_history": true},
+    {"id": "OPP-GRD-DAL", "account_id": "ACC-GRD", "name": "GreenRoute Dallas Expansion", "stage": "Qualification", "value_usd": "980000.00", "close_date": "2027-05-30", "owner": "Demo Sales Engineer", "is_synthetic_history": true},
+    {"id": "OPP-PFS-CAAS", "account_id": "ACC-PFS", "name": "Pacific Charging-as-a-Service Pilot", "stage": "Discovery", "value_usd": "620000.00", "close_date": "2027-04-01", "owner": "Demo Sales Engineer", "is_synthetic_history": true},
+    {"id": "OPP-PFS-SD", "account_id": "ACC-PFS", "name": "San Diego Lessee Hub", "stage": "Closed Won", "value_usd": "2150000.00", "close_date": "2026-09-30", "owner": "Demo Sales Engineer", "is_synthetic_history": true},
+    {"id": "OPP-CSH-BUS", "account_id": "ACC-CSH", "name": "Cascade School Bus Electrification Phase 1", "stage": "Proposal Submitted", "value_usd": "1760000.00", "close_date": "2027-01-30", "owner": "Demo Sales Engineer", "is_synthetic_history": true},
+    {"id": "OPP-UCP-PILOT", "account_id": "ACC-UCP", "name": "UrbanCharge Lakeshore Pilot", "stage": "Closed Won", "value_usd": "540000.00", "close_date": "2026-06-15", "owner": "Demo Sales Engineer", "is_synthetic_history": true},
+    {"id": "OPP-NSL-TAC", "account_id": "ACC-NSL", "name": "NorthStar Tacoma Pilot Depot", "stage": "Closed Won", "value_usd": "870000.00", "close_date": "2026-03-31", "owner": "Demo Sales Engineer", "is_synthetic_history": true}
+  ]
+}

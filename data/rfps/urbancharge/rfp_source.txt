@@ -1,0 +1,101 @@
+#TITLE REQUEST FOR PROPOSAL
+#SUBTITLE Public Fast-Charging Network — Five Commercial Properties
+RFP Reference: UCP-RFP-2026-031
+Customer: UrbanCharge Properties
+Project Name: UrbanCharge Public Fast-Charging Network
+Issue Date: November 16, 2026
+Proposal Due Date: January 22, 2027
+Anticipated Award Date: March 1, 2027
+Procurement Contact: Development & Amenities Group, UrbanCharge Properties
+
+#H1 1. Overview
+UrbanCharge Properties owns and operates retail and mixed-use centers across the Chicago metropolitan area. UrbanCharge intends to deploy branded public DC fast charging at five properties as a customer amenity and revenue stream, and seeks a single provider for hardware, installation, payment integration, network operations and maintenance.
+
+This document is a synthetic RFP created for a software demonstration. All organizations, sites and figures are fictional.
+
+#H1 2. Project Objectives
+- Deliver reliable, high-power public charging with a best-in-class driver experience.
+- Accept contactless credit and debit card payment at every charger without requiring an app.
+- Maximize charger availability through proactive monitoring and maintenance.
+
+Number of Sites: 5
+
+#H1 3. General Technical Requirements
+Connector Standard: CCS1 and NACS (both connectors required at every charger)
+Communication Protocol: OCPP 2.0.1 (mandatory)
+Network Connectivity: LTE cellular (mandatory)
+Supply Voltage: 480 V three-phase
+Required Certification: UL 2202
+Payment Integration: Contactless EMV credit/debit card reader at every charger (mandatory)
+Plug and Charge: ISO 15118 support preferred
+
+#PAGEBREAK
+#H1 4. Site Requirements
+#H2 4.1 Site 1: Lakeshore Plaza
+Location: Chicago, IL
+Minimum Charging Ports: 8
+Minimum Power per Port: 150 kW
+Peak Hour Sessions: 10 sessions per hour
+Average Session Energy: 40 kWh
+Average Dwell Time: 30 minutes
+Available Grid Capacity: 1,000 kW
+Parking Bays: 10
+Ambient Temperature Range: -27°C to 36°C
+
+#H2 4.2 Site 2: Oakbrook Commons
+Location: Oak Brook, IL
+Minimum Charging Ports: 6
+Minimum Power per Port: 150 kW
+Peak Hour Sessions: 6 sessions per hour
+Average Session Energy: 38 kWh
+Average Dwell Time: 35 minutes
+Available Grid Capacity: 600 kW
+Parking Bays: 8
+Ambient Temperature Range: -27°C to 36°C
+
+#H2 4.3 Site 3: Riverside Market
+Location: Riverside, IL
+Minimum Charging Ports: 4
+Minimum Power per Port: 150 kW
+Peak Hour Sessions: 4 sessions per hour
+Average Session Energy: 35 kWh
+Average Dwell Time: 30 minutes
+Available Grid Capacity: 400 kW
+Parking Bays: 6
+Ambient Temperature Range: -27°C to 36°C
+
+#PAGEBREAK
+#H2 4.4 Site 4: Northfield Office Park
+Location: Northfield, IL
+Minimum Charging Ports: 6
+Minimum Power per Port: 100 kW
+Peak Hour Sessions: 5 sessions per hour
+Average Session Energy: 30 kWh
+Average Dwell Time: 60 minutes
+Available Grid Capacity: 900 kW
+Parking Bays: 8
+Ambient Temperature Range: -27°C to 36°C
+
+#H2 4.5 Site 5: Westgate Retail Center
+Location: Schaumburg, IL
+Minimum Charging Ports: 10
+Minimum Power per Port: 150 kW
+Peak Hour Sessions: 12 sessions per hour
+Average Session Energy: 42 kWh
+Average Dwell Time: 30 minutes
+Available Grid Capacity: Not yet determined — utility load study in progress
+Parking Bays: 12
+Ambient Temperature Range: -28°C to 36°C
+
+#H1 5. Commercial Requirements
+Indicative Budget: USD 5,200,000
+Target Completion: Q4 2027
+Equipment Delivery Deadline: August 31, 2027
+Warranty: Minimum 5 years parts and labor on all charging hardware
+Uptime SLA: 97% per charger, measured monthly
+
+#PAGEBREAK
+#H1 6. Compliance and Submission
+- All chargers must be UL 2202 listed, OCPP 2.0.1 compliant, and equipped with contactless payment.
+- Both CCS1 and NACS connectors must be available at every charger.
+- Bidders must state any assumed grid capacity and the associated mitigation plan.

@@ -1,0 +1,33 @@
+{
+  "rfp_key": "metrotransit",
+  "project": {
+    "customer_name": "MetroTransit Authority",
+    "project_name": "Eastgate Electric Bus Depot",
+    "rfp_reference": "MTA-2026-117",
+    "issue_date": "2026-11-09",
+    "award_date": "2027-02-01",
+    "total_fleet_size": 60,
+    "site_count": 1,
+    "connector_types": ["CCS1"],
+    "ocpp_version": "2.0.1",
+    "network_connectivity": ["Ethernet"],
+    "supply_voltage_v": 480,
+    "certifications": ["UL 2202"],
+    "buy_america": true,
+    "budget_usd": 7500000,
+    "target_completion": "Q3 2027",
+    "delivery_deadline": "2027-07-30",
+    "warranty_years": 6,
+    "uptime_sla_pct": 98
+  },
+  "sites": {
+    "Eastgate Bus Operations Depot": {
+      "location": "Denver, CO", "fleet_size": 60, "battery_capacity_kwh": 450, "daily_energy_kwh": 290,
+      "vehicle_max_dc_kw": 150, "arrival_window": "20:30-23:00", "departure_window": "04:30-06:00",
+      "charging_window_hours": 7, "grid_capacity_kw": 3000, "parking_bays": 64, "min_simultaneous": 60, "vehicle_rotation": false,
+      "required_charger_type": "DC", "temp_min_c": -29, "temp_max_c": 38
+    }
+  },
+  "expected_missing": [],
+  "expected_ambiguous": [{"site": "Eastgate Bus Operations Depot", "field": "grid_capacity_kw"}]
+}

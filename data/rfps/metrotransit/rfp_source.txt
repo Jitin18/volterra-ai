@@ -1,0 +1,62 @@
+#TITLE REQUEST FOR PROPOSAL
+#SUBTITLE Eastgate Electric Bus Depot — Overnight Charging Infrastructure
+RFP Reference: MTA-2026-117
+Customer: MetroTransit Authority
+Project Name: Eastgate Electric Bus Depot
+Issue Date: November 9, 2026
+Proposal Due Date: December 18, 2026
+Anticipated Award Date: February 1, 2027
+Procurement Contact: Office of Procurement and Contracts, MetroTransit Authority
+
+#H1 1. Background
+MetroTransit Authority ("the Agency") operates 780 buses across the metropolitan region and has committed to a zero-emission fleet by 2035. The Agency seeks a turnkey overnight depot charging solution for 60 battery-electric transit buses at its Eastgate Bus Operations Depot.
+
+This document is a synthetic RFP created for a software demonstration. All organizations, sites and figures are fictional.
+
+#H1 2. Project Objectives
+- Charge 60 battery-electric buses overnight so that every bus is ready for morning pull-out.
+- Operate within the depot's grid service limit at all times using managed charging.
+- Provide depot charge scheduling integrated with the Agency's fleet management system.
+
+Total Fleet Size: 60 vehicles
+Number of Sites: 1
+
+#H1 3. General Technical Requirements
+Connector Standard: CCS1
+Communication Protocol: OCPP 2.0.1 (mandatory)
+Network Connectivity: Ethernet (Agency fiber network available at the depot)
+Supply Voltage: 480 V three-phase
+Required Certification: UL 2202
+Buy America: Compliance with FTA Buy America requirements is mandatory; bidders must provide manufacturer certification
+
+#PAGEBREAK
+#H1 4. Site Requirements
+#H2 4.1 Site 1: Eastgate Bus Operations Depot
+Location: Denver, CO
+Fleet Size: 60 battery-electric transit buses
+Vehicle Type: 40-ft transit bus, 450 kWh battery
+Daily Energy per Vehicle: 290 kWh
+Vehicle Max DC Charge Rate: 150 kW
+Arrival Window: 20:30 - 23:00
+Departure Window: 04:30 - 06:00
+Charging Window: 7 hours
+Available Grid Capacity: 3,000 kW following the approved utility service upgrade (current service 2,000 kW; upgrade completion scheduled Q1 2027)
+Parking Bays: 64
+Minimum Simultaneous Charging: 60 vehicles
+Vehicle Rotation: Not permitted — buses remain connected in their assigned lane once parked
+Charger Type Required: DC (mandatory)
+Ambient Temperature Range: -29°C to 38°C
+
+#H1 5. Commercial Requirements
+Indicative Budget: USD 7,500,000
+Target Completion: Q3 2027
+Equipment Delivery Deadline: July 30, 2027
+Warranty: Minimum 6 years parts and labor on all charging hardware
+Uptime SLA: 98% per charger, measured monthly
+
+#PAGEBREAK
+#H1 6. Compliance and Submission
+- Equipment must be UL 2202 listed and OCPP 2.0.1 compliant.
+- Bidders must provide Buy America manufacturer certification for all charging equipment.
+- Bidders must demonstrate, using a charging schedule, that every bus can be fully charged within the overnight window without exceeding the grid service limit.
+- The Agency's current electrical service is 2,000 kW. Bidders must describe the operational impact if the service upgrade is delayed.

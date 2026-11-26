@@ -1,0 +1,6 @@
+backend/.venv
+backend/storage
+**/__pycache__
+frontend/node_modules
+frontend/.next
+.git

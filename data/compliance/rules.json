@@ -1,0 +1,25 @@
+{
+  "_disclaimer": "SYNTHETIC COMPLIANCE RULE SET for demonstration. Results indicate consistency with RFP requirements against synthetic catalog data; they are not regulatory certification.",
+  "rules": [
+    {"id": "CR-001", "name": "Connector compatibility", "category": "Technical", "mandatory": true, "severity": "critical", "description": "Every required connector type is offered by the selected charger."},
+    {"id": "CR-002", "name": "Supply voltage compatibility", "category": "Electrical", "mandatory": true, "severity": "critical", "description": "Site supply voltage is within the charger's supported input voltages."},
+    {"id": "CR-003", "name": "Grid capacity", "category": "Electrical", "mandatory": true, "severity": "critical", "description": "Peak site import stays within the available grid capacity; capacity source must be verified."},
+    {"id": "CR-004", "name": "Charging energy feasibility", "category": "Operational", "mandatory": true, "severity": "critical", "description": "Schedule simulation shows every vehicle/session receives its required energy before departure."},
+    {"id": "CR-005", "name": "Minimum power per port", "category": "Technical", "mandatory": true, "severity": "high", "description": "Charger per-connector maximum meets the RFP minimum power per port."},
+    {"id": "CR-006", "name": "Charger type requirement", "category": "Technical", "mandatory": true, "severity": "high", "description": "Mandatory charger category (e.g. DC) is satisfied."},
+    {"id": "CR-007", "name": "Communication protocol (OCPP)", "category": "Software", "mandatory": true, "severity": "high", "description": "Charger supports the required OCPP version."},
+    {"id": "CR-008", "name": "Network connectivity", "category": "Software", "mandatory": true, "severity": "high", "description": "Charger and site support the required network connectivity."},
+    {"id": "CR-009", "name": "Required certification", "category": "Regulatory", "mandatory": true, "severity": "high", "description": "Required listing appears in the (synthetic) catalog certification list. Not a verification of real certification."},
+    {"id": "CR-010", "name": "Warranty term", "category": "Commercial", "mandatory": true, "severity": "medium", "description": "Base warranty plus available extension meets the required warranty term."},
+    {"id": "CR-011", "name": "Product availability", "category": "Supply", "mandatory": true, "severity": "critical", "description": "Product is orderable (not End of Sale); Limited availability requires review."},
+    {"id": "CR-012", "name": "Lead time vs. delivery deadline", "category": "Supply", "mandatory": true, "severity": "high", "description": "Lead time from award date fits before the equipment delivery deadline."},
+    {"id": "CR-013", "name": "Operating temperature range", "category": "Environmental", "mandatory": true, "severity": "high", "description": "Site ambient temperature range is within the product's operating range."},
+    {"id": "CR-014", "name": "Parking bay capacity", "category": "Site", "mandatory": true, "severity": "high", "description": "Connector count fits the available parking bays."},
+    {"id": "CR-015", "name": "Charger footprint", "category": "Site", "mandatory": true, "severity": "medium", "description": "Charger footprint fits the site's maximum pedestal footprint."},
+    {"id": "CR-016", "name": "Payment integration", "category": "Customer-specific", "mandatory": true, "severity": "high", "description": "Contactless payment is supported when the RFP requires it."},
+    {"id": "CR-017", "name": "Uptime SLA", "category": "Service", "mandatory": true, "severity": "medium", "description": "Offered service package uptime target meets the RFP SLA."},
+    {"id": "CR-018", "name": "Buy America documentation", "category": "Customer-specific", "mandatory": true, "severity": "high", "description": "Customer-mandated domestic content certification; synthetic catalog holds no evidence, so this always requires review when requested."},
+    {"id": "CR-019", "name": "Preferred charger type", "category": "Preference", "mandatory": false, "severity": "low", "description": "Configuration matches the RFP's preferred charger type."},
+    {"id": "CR-020", "name": "ISO 15118 Plug & Charge", "category": "Preference", "mandatory": false, "severity": "low", "description": "Charger supports ISO 15118 when preferred."}
+  ]
+}
